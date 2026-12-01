@@ -3,30 +3,30 @@
 class Urfluency < Formula
   desc "Shows how your code and agent-assisted work hold up, analyzed locally"
   homepage "https://urfluency.com"
-  version "1.10.0"
+  version "1.10.1"
   license "FSL-1.1-MIT"
 
   depends_on "git"
 
   on_macos do
     on_arm do
-      url "https://github.com/roburns/urfluency-cli/releases/download/v1.10.0/urfluency_1.10.0_darwin_arm64.tar.gz"
-      sha256 "16b62a6a5de25e952eca95ce8ddcab3c5370d69649e8d7d0aaff65e5bb7c471d"
+      url "https://github.com/roburns/urfluency-cli/releases/download/v1.10.1/urfluency_1.10.1_darwin_arm64.tar.gz"
+      sha256 "a4429eaa0bd997cfbd15770a3a45f473a4ea770ea64659bd1c03ca58c21af87a"
     end
     on_intel do
-      url "https://github.com/roburns/urfluency-cli/releases/download/v1.10.0/urfluency_1.10.0_darwin_amd64.tar.gz"
-      sha256 "5e7700885aff26e9096c279f7aee5d37ff6d10b3aec172dc9f72ebe4267779c9"
+      url "https://github.com/roburns/urfluency-cli/releases/download/v1.10.1/urfluency_1.10.1_darwin_amd64.tar.gz"
+      sha256 "34d00eef27162b34bd675b2bc072f5f83d3cd5e0da9cab55193dcce668557ea4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/roburns/urfluency-cli/releases/download/v1.10.0/urfluency_1.10.0_linux_arm64.tar.gz"
-      sha256 "9d34597bfd63cd80a902c172750f937fb8e542c7a7e8b7718b8e82a8e1f1c618"
+      url "https://github.com/roburns/urfluency-cli/releases/download/v1.10.1/urfluency_1.10.1_linux_arm64.tar.gz"
+      sha256 "de9c40578674659c717f50e2f292a4f96f7d6809db54eb68a6d2b758db8ace28"
     end
     on_intel do
-      url "https://github.com/roburns/urfluency-cli/releases/download/v1.10.0/urfluency_1.10.0_linux_amd64.tar.gz"
-      sha256 "e4f38a4485d709e02026cb39ae30b871ccec20480d6cba14f6de5517a2511076"
+      url "https://github.com/roburns/urfluency-cli/releases/download/v1.10.1/urfluency_1.10.1_linux_amd64.tar.gz"
+      sha256 "9ce310e38ef2b1b785dad72b197fbbea0b305baf937f0cde50255dd7ee22f657"
     end
   end
 
